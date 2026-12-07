@@ -1,0 +1,198 @@
+# Open Letter License (Developer Alpha Preview)
+
+**Developer Alpha Preview.** This version of the Open Letter License applies to the
+Open Letter developer alpha preview only. It will be replaced by a formal
+version before any class is submitted to SPDX for listing.
+
+*The licence an Open Letter Project declares for its own code, in one of
+three classes: Standard, Tools or Enterprise. The project's owner is the
+licensor. Platform mechanics are referenced in the Open Letter EULA and the
+Open Letter Participant Agreement, which change by notice without changing
+this text.*
+
+**SPDX identifiers:** `LicenseRef-OpenLetter-Standard`,
+`LicenseRef-OpenLetter-Tools` and `LicenseRef-OpenLetter-Enterprise`. No
+listed identifier is proposed for the alpha. Each identifier's published text
+is Part 1 of this licence together with that class's Part.
+
+---
+
+## Part 1. Terms common to every class
+
+### 1. Definitions
+
+**Licensor**: the person or entity that owns the copyright in the Work and
+offers it under this licence. For an Open Letter Project, the project's owner.
+
+**Work**: the code, documentation and other material the Licensor offers
+under this licence, as identified by the licence identifier in its files.
+
+**You**: anyone who receives or uses the Work.
+
+**Open Letter**: Open Letter, Inc., a Delaware corporation, which operates
+the Open Letter platform.
+
+**Open Letter EULA**: the Open Letter End User Licence Agreement, published by
+Open Letter at https://openletter.cc/legal/eula, as in force from time to time. It licenses the Open
+Letter software and sets the platform royalty, reporting and payment rails.
+
+**Open Letter Participant Agreement**: the Open Letter Participant Agreement, published
+at https://openletter.cc/legal/participant-agreement, as in force from time to time. It governs contributions to the
+Work and contributor royalties.
+
+**Merge Notes**: the signed terms recorded with a merge, as defined in the
+Open Letter Participant Agreement.
+
+**The Rails**: Open Letter's identity, licence and royalty gates, and its
+Stripe payment rails, as described in the Open Letter EULA.
+
+### 2. Third-party material
+
+Third-party code keeps its own licence. This licence never relicenses it.
+Third-party notices in the Work must be kept.
+
+### 3. Licence expressions
+
+3.1 This licence may be combined with another licence in an SPDX licence
+expression only as the class Part allows.
+
+3.2 An expression that names this licence inside an `OR`, or that joins it in
+a way the class Part forbids, does not license the Work.
+
+### 4. Restrictions in every class
+
+You must not:
+(a) use the Work, or any output of it, to train, fine-tune or evaluate any
+    machine-learning model or automated tool, anywhere in the universe;
+(b) circumvent, disable or falsify the Rails;
+(c) remove or alter licence, copyright or attribution notices; or
+(d) use the Work in breach of export-control or sanctions law.
+
+### 5. No other rights
+
+No right is granted except as this licence states. No patent licence is
+granted except to use the Work as this licence permits. Contributions to the
+Work are governed by the Open Letter Participant Agreement.
+
+### 6. Disclaimer and exclusion of liability
+
+THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. TO THE FULLEST
+EXTENT PERMITTED BY LAW, NEITHER THE LICENSOR NOR OPEN LETTER HAS ANY
+LIABILITY TO YOU ARISING FROM THE WORK. Where a zero limit is unenforceable,
+liability is limited to the minimum the law permits, and in any case to the
+greater of USD 100 and the amounts you paid for the Work in the 12 months
+before the claim.
+
+### 7. Termination
+
+Your rights under this licence end automatically if you breach it. They are
+restored if you cure the breach within 30 days of becoming aware of it,
+unless the Licensor has terminated them for a repeated breach.
+
+### 8. Transfers
+
+Your rights are conditioned on continued compliance, whoever holds the Work
+after any sale, merger or other transfer. Anyone who continues to use or
+distribute the Work after acquiring it accepts this licence.
+
+### 9. Law
+
+This licence is governed by the laws of the State of Delaware. Disputes are
+resolved as the Open Letter EULA provides.
+
+---
+
+## Part 4. Enterprise class
+
+*Identifier: `LicenseRef-OpenLetter-Enterprise`. Never submitted for listing
+by SPDX unless the owner decides otherwise.*
+
+### E1. Grant
+
+Subject to Part 1 and this Part, the Licensor grants you a licence to use the
+Work, and to copy, modify and distribute it, only as this Part and any
+Enterprise agreement between you and the Licensor allow.
+
+### E2. Source may or may not be available
+
+E2.1 The Licensor may publish all, part or none of the Work's source, on any
+host or none. Publishing any part grants no right beyond this Part.
+
+E2.2 What the Licensor publishes may differ from what runs in a release. A
+public repository may hold only a description, documentation or other
+informational material.
+
+E2.3 This licence is not an open-source licence, and it is not a promise
+that the source is available.
+
+E2.4 This licence covers the release as the Licensor distributes it. The
+Licensor has no obligation to provide source. Source in a public repository,
+if any, may differ from the release, and is not licensed under this Part
+unless that repository says so.
+
+E2.5 **Closed source.** The release is licensed, not sold. Its binaries are
+not to be copied, redistributed or published except as the Open Letter EULA
+allows. You must not modify or tamper with it, or remove or alter its notices,
+and you must not reverse engineer, decompile or disassemble it except where
+applicable law expressly permits. Where the law permits decompiling, for
+example for interoperability, that permission does not license the use of any
+patented method the release carries. This restriction is enforceable as a term
+of this licence, and under copyright, patent and any other law, to the extent
+each applies.
+
+E2.6 You accept this licence when you install or use the release. Its full
+text is published at https://openletter.cc/legal/license and is included in each release as
+`LICENSE`.
+
+### E3. Hosting
+
+An Enterprise project may be hosted on any host, including its own, or by
+Open Letter. It need not publish a repository on any git provider, though it
+may.
+
+### E4. Other developers' packages
+
+E4.1 An Enterprise project may include or depend on Open Letter packages of
+other Licensors, under their own classes, and pays their licence fees
+through the Rails.
+
+E4.2 Each included package keeps its own licence for its own part. A Standard
+part keeps every Standard condition (Part 2), including distribution through
+the Rails. A Tools part is never shipped (F2.2, F3); its use is paid as F5 provides.
+
+### E5. Encrypted branches
+
+An Enterprise project may use Open Letter's encrypted branches, as the Open
+Letter EULA provides.
+
+### E6. Contributor royalties are optional
+
+E6.1 An Enterprise project need not pay royalties to its own contributors, or
+manage them through Open Letter.
+
+E6.2 The Licensor may choose to join the contributor royalty system for the
+project. If it does, contributions to the project are made, and contributor
+royalties paid, under the Open Letter Participant Agreement, from the date of that choice.
+
+### E7. Fees
+
+Open Letter's fees for an Enterprise project are set in the Open Letter EULA
+or in an Enterprise agreement. The platform royalty of S2.3 does not apply to
+an Enterprise project's own part unless an Enterprise agreement says so.
+
+### E8. Enterprise agreements
+
+A separate written Enterprise agreement, service contract or order form,
+signed by you and the Licensor and referring to this licence, may add terms
+or change them, for example custom hosting, service levels, security or key
+custody. Where it conflicts with this Part, that agreement governs between
+its parties. Otherwise this licence and the Open Letter EULA are the entire
+agreement.
+
+### E9. Combining with other licences
+
+The Enterprise class may be joined to another licence only with `AND`, with
+the other part in brackets, as in
+`LicenseRef-OpenLetter-Enterprise AND (LicenseRef-OpenLetter-Standard)`. Each
+licence then applies to its own part. It is never placed inside an `OR`, and
+never joined to the Tools class.
